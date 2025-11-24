@@ -1,0 +1,217 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>For Ranjitha ❤️</title>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@500;700&family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+<style>
+  body {
+    margin: 0;
+    padding: 0;
+    height: 100vh;
+    width: 100vw;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background: linear-gradient(135deg, #ffe4ec, #ffb3c6);
+    font-family: 'Poppins', sans-serif;
+    overflow: hidden;
+  }
+
+  .container {
+    text-align: center;
+    animation: fadeIn 1.6s ease-in-out;
+  }
+
+  h1 {
+    font-family: 'Playfair Display', serif;
+    font-size: 48px;
+    color: #c2185b;
+    text-shadow: 0 0 18px #ff5f9e;
+    margin-bottom: 10px;
+  }
+
+  p.subtitle {
+    font-size: 20px;
+    color: #7a3b47;
+    margin-bottom: 30px;
+  }
+
+  .btn {
+    background: #c2185b;
+    color: white;
+    padding: 14px 26px;
+    font-size: 22px;
+    border-radius: 14px;
+    border: none;
+    cursor: pointer;
+    box-shadow: 0 0 20px #ff5f9e;
+    animation: heartbeat 1.6s infinite;
+  }
+
+  @keyframes heartbeat {
+    0% { transform: scale(1); }
+    50% { transform: scale(1.08); }
+    100% { transform: scale(1); }
+  }
+
+  #revealBox {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(0,0,0,0.55);
+    backdrop-filter: blur(4px);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    opacity: 0;
+    pointer-events: none;
+    transition: opacity 0.7s ease;
+  }
+
+  .msgCard {
+    background: white;
+    padding: 40px;
+    width: 85%;
+    max-width: 480px;
+    border-radius: 22px;
+    text-align: center;
+    box-shadow: 0 0 25px rgba(255,135,168,0.6);
+  }
+
+  .msgCard h2 {
+    font-family: 'Playfair Display', serif;
+    font-size: 32px;
+    color: #c2185b;
+    margin-bottom: 12px;
+  }
+
+  .msgCard p {
+    font-size: 19px;
+    color: #6b4b57;
+    line-height: 1.6;
+  }
+
+  @keyframes fadeIn {
+    from { opacity: 0; transform: translateY(20px); }
+    to { opacity: 1; transform: translateY(0); }
+  }
+
+</style>
+</head>
+<body>
+<div class="container">
+  <h2 style="font-family:'Playfair Display',serif;font-size:28px;color:#c2185b;margin:0 0 10px 0;text-shadow:0 0 14px #ff7aaa;">I Love You ❤️</h2>
+  <h1>For Ranjitha ❤️</h1>
+  <p class="subtitle">Happy 1st Anniversary My Love ❤️ — A little romantic surprise… just for you.</p>
+  <button class="btn" onclick="showMessage()">Tap to Reveal 💖</button>
+</div>
+
+<div id="revealBox">
+  <div class="msgCard">
+    <h2>Happy 1st Anniversary, My Love ❤️</h2>
+    <p>
+      From the moment you walked into my life,<br>
+      everything became softer… sweeter… more beautiful… and unforgettable.<br><br>
+      Thank you for making my world feel like home.<br>
+      I love you more every single day, Ranjitha. ❤️
+      <br><br>
+      Happy 1st Anniversary to us 💞
+    </p>
+  </div>
+</div>
+
+<script>
+function showMessage() {
+  const box = document.getElementById('revealBox');
+  box.style.opacity = 1;
+  box.style.pointerEvents = 'auto';
+}
+</script>
+<script>
+// Rose rain effect
+function createRose(){
+  const rose = document.createElement('div');
+  rose.innerHTML = '🌹';
+  rose.style.position = 'fixed';
+  rose.style.top = '-40px';
+  rose.style.left = Math.random()*100 + 'vw';
+  rose.style.fontSize = (26 + Math.random()*14) + 'px';
+  rose.style.opacity = 0.9;
+  rose.style.animation = 'fall 4s linear forwards';
+  document.body.appendChild(rose);
+  setTimeout(()=> rose.remove(), 4000);
+}
+setInterval(createRose, 700);
+</script>
+<style>
+@keyframes fall{
+  0%{transform:translateY(0);opacity:1;}
+  100%{transform:translateY(110vh);opacity:0;}
+}
+</style>
+<script>
+// Floating heart particles
+function createHeart(){
+  const h=document.createElement('div');
+  h.innerHTML='💖';
+  h.style.position='fixed';h.style.left=Math.random()*100+'vw';h.style.bottom='-30px';
+  h.style.fontSize=(20+Math.random()*20)+'px';h.style.opacity=0.8;
+  h.style.animation='floatUp 6s linear forwards';
+  document.body.appendChild(h);
+  setTimeout(()=>h.remove(),6000);
+}
+setInterval(createHeart,900);
+
+// Golden glitter shimmer
+function createSpark(){
+  const s=document.createElement('div');
+  s.style.position='fixed';s.style.top=Math.random()*100+'vh';s.style.left=Math.random()*100+'vw';
+  s.style.width='4px';s.style.height='4px';s.style.background='rgba(255,215,0,0.8)';
+  s.style.borderRadius='50%';s.style.boxShadow='0 0 8px gold';
+  s.style.animation='sparkle 1.5s ease-out forwards';
+  document.body.appendChild(s);
+  setTimeout(()=>s.remove(),1500);
+}
+setInterval(createSpark,450);
+
+// Growing rose bloom behind reveal box
+const revealBox=document.getElementById('revealBox');
+const bloom=document.createElement('div');
+bloom.innerHTML='🌹';
+bloom.style.position='absolute';bloom.style.fontSize='20px';bloom.style.opacity='0';
+bloom.style.top='50%';bloom.style.left='50%';bloom.style.transform='translate(-50%,-50%)';
+bloom.style.transition='all 2s ease';
+document.body.appendChild(bloom);
+
+function bloomRose(){
+  bloom.style.fontSize='180px';bloom.style.opacity='0.25';
+}
+
+// Breathing animation for screen
+const body=document.querySelector('body');
+body.style.animation='breath 6s ease-in-out infinite';
+
+// Second page signature reveal
+document.body.insertAdjacentHTML('beforeend',`
+<div id="signaturePage" style="position:fixed;inset:0;background:rgba(0,0,0,0.85);color:white;font-family:'Playfair Display',serif;display:flex;flex-direction:column;justify-content:center;align-items:center;text-align:center;opacity:0;pointer-events:none;transition:opacity 1s ease;">
+  <h1 style="font-size:44px;margin-bottom:12px;">Forever Yours</h1>
+  <h2 style="font-size:32px;color:#ff9bbd;">— Harsha</h2>
+</div>`);
+
+const signature=document.getElementById('signaturePage');
+
+// Enhance showMessage function
+const oldShow=showMessage;
+showMessage=function(){ oldShow(); bloomRose(); setTimeout(()=>{signature.style.opacity=1;signature.style.pointerEvents='auto';},4000);} 
+</script>
+<style>
+@keyframes floatUp{0%{transform:translateY(0);opacity:1;}100%{transform:translateY(-120vh);opacity:0;}}
+@keyframes sparkle{0%{opacity:1;transform:scale(1);}100%{opacity:0;transform:scale(0.2);}}
+@keyframes breath{0%{transform:scale(1);}50%{transform:scale(1.012);}100%{transform:scale(1);}}
+</style>
+</body>
+</html>
